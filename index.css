@@ -1,0 +1,31 @@
+body{
+    color: rgb(54, 49, 46);
+    display: flex;
+    flex-wrap: wrap;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    justify-content: center;
+    background-color: antiquewhite;
+    font-style: oblique;
+    
+}
+h1{
+    color: rgb(146, 78, 53);
+}
+h3{
+    color: rgb(88, 62, 112);
+}
+h2{
+    color: rgb(143, 129, 92);
+}
+b{
+    color: rgb(184, 127, 53);
+}
+nav{
+    align-content: space-between;
+    text-align:  center;
+    box-sizing: border-box;
+}
+.ol1{
+    text-align: left;
+}
